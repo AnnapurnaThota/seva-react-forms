@@ -1,24 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import{ useState } from "react";
+import SandyaGurukulam from "./forms/sandyaGurukulam";
+import YuvaSetu from "./forms/yuvaSetu";
 
 function App() {
   return (
+    <>
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>Sandya Gurukulam Registration Form</h1>
+      <SandyaGurukulam />
     </div>
+    <div className="App">
+      <h1>Yuva Setu Registration Form</h1>
+      <YuvaSetu/>
+    </div>
+    </>
   );
 }
 
